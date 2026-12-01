@@ -6,8 +6,8 @@
 - Собрал Kinoshoot — сервис, который сам делает и публикует ИИ-ролики.
 - Делаю ботов для заявок, записи клиентов и оплаты, ИИ-ассистентов по базе знаний, интеграции с CRM и 1С.
 
-**Цены, кейсы и видеообзоры:** https://arturgalstyan.com
-**Отзывы заказчиков:** https://freelance.ru/traping1
+**Цены, кейсы и видеообзоры:** https://arturgalstyan.com  
+**Отзывы заказчиков:** https://freelance.ru/traping1  
 **Связь:** Telegram @handsomyoungboy
 
 ---
