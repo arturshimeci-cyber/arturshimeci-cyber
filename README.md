@@ -1,6 +1,6 @@
 # Artur Galstyan
 
-**Full-stack developer based in Armenia.** I build websites and client dashboards, Telegram bots, AI assistants and AI video — from the first brief to deployment on your server.
+**Full-stack developer based in Yerevan, Armenia.** I build websites and client dashboards, Telegram bots, AI assistants and AI video — from the first brief to deployment on your server.
 
 6+ years of experience · on freelance.ru since 2020 · 37 positive reviews · I work in English, Russian and Armenian.
 
@@ -32,7 +32,7 @@ More case studies with video walkthroughs: [arturgalstyan.com/en/works](https://
 
 ## How I work
 
-I split every project into stages with a price and timeline for each, and demo every stage on a test address or test bot. You get the source code, access and run instructions. For 7 days after handover I fix free of charge anything that doesn't match the brief.
+I split every project into stages with a price and timeline for each, and demo every stage on a test address or test bot. You get the source code, access and run instructions. For 15 days after handover I fix free of charge anything that doesn't match the brief.
 
 ## Hire me
 
