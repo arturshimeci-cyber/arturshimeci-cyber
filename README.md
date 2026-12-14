@@ -1,49 +1,55 @@
 # Artur Galstyan
 
-**Full-stack developer based in Yerevan, Armenia.** I build websites and client dashboards, Telegram bots, AI assistants and AI video — from the first brief to deployment on your server.
+**Full-stack developer: Next.js client dashboards, Telegram bots, AI automation**
 
-6+ years of experience · on freelance.ru since 2020 · 37 positive reviews · I work in English, Russian and Armenian.
+Artur Galstyan, full-stack developer. 6+ years of experience, working with clients as a freelancer since 2020, 40 positive client reviews.
 
-## What I do
+What I build:
+- client dashboards and admin panels on Next.js and PostgreSQL: sign-in, roles, requests, payments;
+- Telegram bots: lead capture, appointment booking, payments, AI assistants that answer from your knowledge base;
+- AI automation: videos, documents and requests processed by neural networks;
+- migrations from WordPress to Next.js with data reconciliation;
+- 1C customization and MS SQL Server databases;
+- Kotlin mobile apps.
 
-- **Websites and dashboards** — landing pages, catalogs, online stores, services with client dashboards, roles and payments.
-- **Telegram bots** — requests, client booking, mailings, payments, admin commands.
-- **AI assistants and automation** — assistants for Telegram and WhatsApp on your knowledge base, with handover to a person; extracting data from emails and documents into a CRM.
-- **AI video** — short videos with an AI presenter for Reels, Shorts and ads; AI-assisted editing of your own footage.
-- **Migration to a modern stack** — moving WordPress sites and platforms to Next.js and PostgreSQL with data reconciliation.
-- **1C customization** — print forms, reports on the data composition system, extensions that keep vendor support.
+Recent work:
+- migrated a platform with client dashboards and 2,250 users from WordPress to Next.js and PostgreSQL, with zero balance discrepancies after the move;
+- an AI video service with auto-posting that has published 612 videos to YouTube since August with no manual work;
+- a bot that checks a tour marketplace every 10 seconds and grabs promotion slots: 7 tours placed in the first week.
 
-## Stack
+Stack: TypeScript, Next.js, React, Node.js, Python, FastAPI, PostgreSQL, Prisma, Redis, Docker, Kotlin, 1C, T-SQL.
 
-`Next.js` · `React` · `TypeScript` · `Node.js` · `Python` · `FastAPI` · `PostgreSQL` · `Redis` · `Docker` · `Nginx` · `Linux` · `Telegram Bot API`
+Master's degree, National Polytechnic University of Armenia. Russian, Armenian, English.
 
-## Selected work
+Case studies and prices: https://arturgalstyan.com
 
-| Project | What it is |
-|---|---|
-| [Kinoshoot](https://arturgalstyan.com/en/works/kinorai/) · [kinoshoot.com](https://kinoshoot.com) | AI video web service: script, voice-over, editing and scheduled publishing to YouTube, TikTok and Instagram. FastAPI + Next.js, PostgreSQL, Redis queue, FFmpeg, Docker. 41 screens, 193 API methods, 1,200+ automated tests. |
-| [Kvadro Land](https://arturgalstyan.com/en/works/kvadro-land/) | ATV rental landing page in Tsaghkadzor in three languages, booking via WhatsApp or Telegram, 90+ Lighthouse on mobile. Grew to 39 pages for search. |
-| [Priority transport company](https://arturgalstyan.com/en/works/prioritet/) | Hand-coded website for a heavy-haul carrier: animated map of Russia with routes, request form, analytics goals. 4 days from materials to launch, full load in about 0.7 s. |
-| [Ad-slot booking bot](https://arturgalstyan.com/en/works/tripster-bot/) | Python bot that catches free promotion slots on Tripster every 10 seconds and places tours from a queue managed in Telegram. |
-| [Car review with an AI presenter](https://arturgalstyan.com/en/works/car-review-ai-host/) | 42-second vertical car review where an AI presenter replaces the live host, with lip-synced Russian speech. The client ordered more reviews with the same recipe. |
-| [1C: reports and print forms](https://arturgalstyan.com/en/works/1c/) | External "Management Balance" report for 1C:UNF on the data composition system — no changes to the configuration. |
-
-More case studies with video walkthroughs: [arturgalstyan.com/en/works](https://arturgalstyan.com/en/works/)
-
-## How I work
-
-I split every project into stages with a price and timeline for each, and demo every stage on a test address or test bot. You get the source code, access and run instructions. For 15 days after handover I fix free of charge anything that doesn't match the brief.
-
-## Hire me
-
-- Website: [arturgalstyan.com](https://arturgalstyan.com/en/)
-- Telegram: [@handsomyoungboy](https://t.me/handsomyoungboy)
-- Prices: [arturgalstyan.com/en/prices](https://arturgalstyan.com/en/prices/)
+Telegram channel: https://t.me/arturgalstyan_dev
 
 ---
 
 ### По-русски
 
-Артур Галстян — full-stack разработчик. Делаю сайты и личные кабинеты, Telegram-ботов, ИИ-ассистентов и ИИ-ролики, переношу сайты с WordPress на Next.js, дорабатываю 1С. Работаю поэтапно: цена и срок каждого этапа известны заранее, исходный код остаётся у вас.
+**Full-stack разработчик: личные кабинеты на Next.js, Telegram-боты, ИИ-автоматизация, 1С**
 
-Работы и цены — [arturgalstyan.com](https://arturgalstyan.com/), написать — [Telegram @handsomyoungboy](https://t.me/handsomyoungboy).
+Артур Галстян, full-stack разработчик. 6+ лет опыта, с 2020 года работаю с заказчиками на фрилансе, 40 положительных отзывов.
+
+Что делаю:
+- личные кабинеты и админ-панели на Next.js и PostgreSQL: вход, роли, заявки, оплата;
+- Telegram-боты: заявки, запись клиентов, оплата, ИИ-ассистенты по базе знаний;
+- ИИ-автоматизация: ролики, документы и заявки нейросетью;
+- перенос сайтов и платформ с WordPress на Next.js со сверкой данных;
+- доработку 1С и работу с базами MS SQL Server;
+- мобильные приложения на Kotlin.
+
+Из последних проектов:
+- перенёс платформу с личными кабинетами на 2 250 пользователей с WordPress на Next.js и PostgreSQL; расхождение балансов после переноса — 0;
+- сервис ИИ-видео с автопостингом: с августа опубликовал на YouTube 612 роликов без ручной работы;
+- бот, который каждые 10 секунд ловит места на продвижение на агрегаторе экскурсий: 7 экскурсий за первую неделю.
+
+Стек: TypeScript, Next.js, React, Node.js, Python, FastAPI, PostgreSQL, Prisma, Redis, Docker, Kotlin, 1С, T-SQL.
+
+Магистр, Национальный политехнический университет Армении. Русский, армянский, английский.
+
+Сайт с кейсами и ценами: https://arturgalstyan.com
+
+Telegram-канал: https://t.me/arturgalstyan_dev
