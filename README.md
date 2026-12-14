@@ -2,7 +2,7 @@
 
 **Full-stack developer: Next.js client dashboards, Telegram bots, AI automation**
 
-Artur Galstyan, full-stack developer. 6+ years of experience, working with clients as a freelancer since 2020, 40 positive client reviews.
+Artur Galstyan, full-stack developer. 6+ years of experience, working with clients as a freelancer since 2020, 41 client reviews on freelance.ru.
 
 What I build:
 - client dashboards and admin panels on Next.js and PostgreSQL: sign-in, roles, requests, payments;
@@ -31,7 +31,7 @@ Telegram channel: https://t.me/arturgalstyan_dev
 
 **Full-stack разработчик: личные кабинеты на Next.js, Telegram-боты, ИИ-автоматизация, 1С**
 
-Артур Галстян, full-stack разработчик. 6+ лет опыта, с 2020 года работаю с заказчиками на фрилансе, 40 положительных отзывов.
+Артур Галстян, full-stack разработчик. 6+ лет опыта, с 2020 года работаю с заказчиками на фрилансе, 41 отзыв на freelance.ru.
 
 Что делаю:
 - личные кабинеты и админ-панели на Next.js и PostgreSQL: вход, роли, заявки, оплата;
