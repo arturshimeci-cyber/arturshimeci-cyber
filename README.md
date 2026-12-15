@@ -2,7 +2,7 @@
 
 **Full-stack developer: Next.js client dashboards, Telegram bots, AI automation**
 
-Artur Galstyan, full-stack developer. 6+ years of experience, working with clients as a freelancer since 2020, 41 client reviews on freelance.ru.
+Artur Galstyan, full-stack developer. 6+ years of experience, working with clients as a freelancer since 2020, 45 client reviews on freelance.ru.
 
 What I build:
 - client dashboards and admin panels on Next.js and PostgreSQL: sign-in, roles, requests, payments;
@@ -25,13 +25,19 @@ Case studies and prices: https://arturgalstyan.com
 
 Telegram channel: https://t.me/arturgalstyan_dev
 
+FL.ru profile: https://www.fl.ru/users/arturshimeci/
+
+Article on vc.ru: https://vc.ru/telegram/3319990-stoimost-telegram-bota-i-sostav-smety-na-razrabotku
+
+LinkedIn: https://www.linkedin.com/in/artur-galstyan-702487448/
+
 ---
 
 ### По-русски
 
 **Full-stack разработчик: личные кабинеты на Next.js, Telegram-боты, ИИ-автоматизация, 1С**
 
-Артур Галстян, full-stack разработчик. 6+ лет опыта, с 2020 года работаю с заказчиками на фрилансе, 41 отзыв на freelance.ru.
+Артур Галстян, full-stack разработчик. 6+ лет опыта, с 2020 года работаю с заказчиками на фрилансе, 45 отзывов на freelance.ru.
 
 Что делаю:
 - личные кабинеты и админ-панели на Next.js и PostgreSQL: вход, роли, заявки, оплата;
@@ -53,3 +59,9 @@ Telegram channel: https://t.me/arturgalstyan_dev
 Сайт с кейсами и ценами: https://arturgalstyan.com
 
 Telegram-канал: https://t.me/arturgalstyan_dev
+
+Профиль на FL.ru: https://www.fl.ru/users/arturshimeci/
+
+Статья на vc.ru: https://vc.ru/telegram/3319990-stoimost-telegram-bota-i-sostav-smety-na-razrabotku
+
+LinkedIn: https://www.linkedin.com/in/artur-galstyan-702487448/
